@@ -1,0 +1,39 @@
+
+== Wikipedia-Listen
+S&P 500 HTTP 200
+  Tabelle 0: 503 Zeilen, Spalten ['Symbol', 'Security', 'GICS Sector', 'GICS Sub-Industry', 'Headquarters Location', 'Date added']
+Nasdaq-100 HTTP 200
+
+== Finnhub (Gratisschlüssel)
+Schlüssel gesetzt: ja
+quote AAPL: HTTP 200, {'c': 358.29, 'd': 2.71, 'dp': 0.7621, 'h': 359.5, 'l': 355.64, 'o': 358.37, 'pc': 355.58, 't': 1795801674}
+quote SPY: HTTP 200, {'c': 725.54, 'd': 8.84, 'dp': 1.2334, 'h': 728.52, 'l': 719.61, 'o': 728.52, 'pc': 716.7, 't': 1795801674}
+quote NVO: HTTP 200, {'c': 41.2, 'd': 0.23, 'dp': 0.5614, 'h': 41.27, 'l': 40.58, 'o': 40.66, 'pc': 40.97, 't': 1795801673}
+quote SAP.DE: HTTP 403, None
+quote 7203.T: HTTP 403, None
+quote NESN.SW: HTTP 403, None
+quote ASML.AS: HTTP 403, None
+stock/metric AAPL: HTTP 200, 133 Felder
+  52WeekHigh: 360.83
+  52WeekLow: 243.42
+  forwardPE: 35.75579
+  peTTM: 39.0948
+  peBasicExclExtraTTM: 39.0948
+  peNormalizedAnnual: 39.0948
+  revenueGrowthQuarterlyYoy: 11.72
+  revenueGrowthTTMYoy: 15.06
+  epsGrowthTTMYoy: 20.31
+  marketCapitalization: 5167353
+  dividendYieldIndicatedAnnual: 0.50534
+  beta: 1.051258
+stock/recommendation AAPL: HTTP 200, {'symbol': 'AAPL', 'period': '2026-11-01', 'strongBuy': 11, 'buy': 19, 'hold': 15, 'sell': 3, 'strongSell': 1}
+stock/earnings AAPL: HTTP 200, {'symbol': 'AAPL', 'estimate': 2.0263, 'actual': 2.1, 'period': '2026-09-30', 'surprise': 0.0737, 'surprisePercent': 3.6372, 'year': 2026, 'quarter': 4}
+stock/price-target AAPL: HTTP 403, None
+stock/profile2 AAPL: HTTP 200, {'ticker': 'AAPL', 'name': 'Apple Inc.', 'country': 'US', 'currency': 'USD', 'estimateCurrency': 'USD', 'exchange': 'NASDAQ NMS - GLOBAL MARKET', 'ipo': '1980-12-12', 'marketCapitalization': 5167352.952638999, 'logo': 'https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/AAPL.png', ' …
+stock/metric SPY (ETF): HTTP 200, 19 Felder
+
+== Andere Quellen für internationale Titel
+Yahoo chart SAP.DE: HTTP 200, 2194 Zeichen, Anfang: {"chart":{"result":[{"meta":{"currency":"EUR","symbol":"SAP.DE","exchangeName":"GER","fullExchangeName":"XETRA","instrumentType":"EQUITY","firstTradeDate":892105200,"regularMarketTime":1795797560,"hasPrePostMarketData":false,"gmtoffset":3600,"timezone":"CET","exchangeTimezoneName":"Europe/Berlin","r
+Yahoo chart 7203.T: HTTP 200, 1664 Zeichen, Anfang: {"chart":{"result":[{"meta":{"currency":"JPY","symbol":"7203.T","exchangeName":"JPX","fullExchangeName":"Tokyo","instrumentType":"EQUITY","firstTradeDate":925948800,"regularMarketTime":1795761000,"hasPrePostMarketData":false,"gmtoffset":32400,"timezone":"JST","exchangeTimezoneName":"Asia/Tokyo","reg
+Stooq sap.de: HTTP 404, 271 Zeichen, Anfang: <meta charset=utf-8><title>Stooq</title><center style=font-family:arial;margin-top:50px><p><a href=/><img src=//static.stooq.com/stooq.svg height=68></a><p style=font-size:x-large>The page you requested does not exist<br>or has been moved<p><small><a href=/>Main Page</a>
+iShares URTH Holdings: HTTP 200, 1548005 Zeichen, Anfang: <!DOCTYPE html> | <html xmlns="http://www.w3.org/1999/xhtml" prefix="og: http://ogp.me/ns#" lang="en-US" xml:lang="en-US"> | <head> | <link rel="preload" href="/blk-one02-c-assets/include/bundles/minified-f3f32b83cc55b2b2498a8559c16dcb9.css" as="style" /> | <link rel="preload" href="/blk-one02-c-assets/incl
