@@ -1,0 +1,42 @@
+name: charts
+
+# Holt EINMALIG die Kursverläufe der 10 Detail-Aktien. Läuft nicht automatisch,
+# nur bei Änderung von .trigger/charts oder per Hand (Actions -> charts -> Run workflow).
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.trigger/charts'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: repo-writes
+  cancel-in-progress: false
+
+jobs:
+  charts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Pakete installieren
+        run: pip install requests
+      - name: Kursverläufe holen
+        shell: bash
+        run: |
+          mkdir -p logs data
+          python scripts/fetch_charts.py 2>&1 | tee logs/charts.txt
+      - name: Ergebnis speichern
+        if: always()
+        run: |
+          git config user.name "aktienblick-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -A -- logs data
+          git diff --cached --quiet || git commit -m "Kursverläufe und Log"
+          git pull --rebase origin main
+          git push
