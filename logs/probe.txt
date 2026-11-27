@@ -3,12 +3,30 @@
 S&P 500 HTTP 200
   Tabelle 0: 503 Zeilen, Spalten ['Symbol', 'Security', 'GICS Sector', 'GICS Sub-Industry', 'Headquarters Location', 'Date added']
 Nasdaq-100 HTTP 200
+  Tabelle 0: 11 Zeilen, Spalten ['0', '1']
+  Tabelle 1: 2 Zeilen, Spalten ['Category', 'All-Time Highs[13]', 'All-Time Highs[13].1']
+  Tabelle 2: 41 Zeilen, Spalten ['Year', 'Closing level', 'Change in Index in Points', 'Change in Index in\xa0%']
+  Tabelle 3: 31 Zeilen, Spalten ['Milestone (closing)[13]', 'Date of Record (closing)[13]', 'Trading Days[13]']
+  Tabelle 4: 3 Zeilen, Spalten ['Milestone (closing)[13]', 'Date of Record (closing)[13]', 'Trading Days[13]']
+  Tabelle 5: 1 Zeilen, Spalten ['vteList of NASDAQ-100 companies', 'vteList of NASDAQ-100 companies.1']
+  Tabelle 6: 4 Zeilen, Spalten ['vteNasdaq, Inc.', 'vteNasdaq, Inc..1', 'vteNasdaq, Inc..2']
+  Tabelle 7: 34 Zeilen, Spalten ['vteStock market indices', 'vteStock market indices.1']
+  Tabelle 8: 2 Zeilen, Spalten ['0', '1']
+  Tabelle 9: 4 Zeilen, Spalten ['0', '1']
+  Tabelle 10: 5 Zeilen, Spalten ['0', '1']
+  Tabelle 11: 5 Zeilen, Spalten ['0', '1']
+  Tabelle 12: 2 Zeilen, Spalten ['0', '1']
+  Tabelle 13: 3 Zeilen, Spalten ['0', '1']
+  Tabelle 14: 5 Zeilen, Spalten ['0', '1']
+  Tabelle 15: 2 Zeilen, Spalten ['0', '1']
+  Tabelle 16: 1 Zeilen, Spalten ['vteMajor United States stock market indices', 'vteMajor United States stock market indices.1']
+  Tabelle 17: 8 Zeilen, Spalten ['vteMajor stock market indices of the Americas', 'vteMajor stock market indices of the Americas.1']
 
 == Finnhub (Gratisschlüssel)
 Schlüssel gesetzt: ja
-quote AAPL: HTTP 200, {'c': 358.29, 'd': 2.71, 'dp': 0.7621, 'h': 359.5, 'l': 355.64, 'o': 358.37, 'pc': 355.58, 't': 1795801674}
-quote SPY: HTTP 200, {'c': 725.54, 'd': 8.84, 'dp': 1.2334, 'h': 728.52, 'l': 719.61, 'o': 728.52, 'pc': 716.7, 't': 1795801674}
-quote NVO: HTTP 200, {'c': 41.2, 'd': 0.23, 'dp': 0.5614, 'h': 41.27, 'l': 40.58, 'o': 40.66, 'pc': 40.97, 't': 1795801673}
+quote AAPL: HTTP 200, {'c': 358.7, 'd': 3.12, 'dp': 0.8774, 'h': 359.5, 'l': 355.64, 'o': 358.37, 'pc': 355.58, 't': 1795801764}
+quote SPY: HTTP 200, {'c': 726.04, 'd': 9.34, 'dp': 1.3032, 'h': 728.52, 'l': 719.61, 'o': 728.52, 'pc': 716.7, 't': 1795801764}
+quote NVO: HTTP 200, {'c': 41.21, 'd': 0.24, 'dp': 0.5858, 'h': 41.27, 'l': 40.58, 'o': 40.66, 'pc': 40.97, 't': 1795801764}
 quote SAP.DE: HTTP 403, None
 quote 7203.T: HTTP 403, None
 quote NESN.SW: HTTP 403, None
@@ -37,3 +55,14 @@ Yahoo chart SAP.DE: HTTP 200, 2194 Zeichen, Anfang: {"chart":{"result":[{"meta":
 Yahoo chart 7203.T: HTTP 200, 1664 Zeichen, Anfang: {"chart":{"result":[{"meta":{"currency":"JPY","symbol":"7203.T","exchangeName":"JPX","fullExchangeName":"Tokyo","instrumentType":"EQUITY","firstTradeDate":925948800,"regularMarketTime":1795761000,"hasPrePostMarketData":false,"gmtoffset":32400,"timezone":"JST","exchangeTimezoneName":"Asia/Tokyo","reg
 Stooq sap.de: HTTP 404, 271 Zeichen, Anfang: <meta charset=utf-8><title>Stooq</title><center style=font-family:arial;margin-top:50px><p><a href=/><img src=//static.stooq.com/stooq.svg height=68></a><p style=font-size:x-large>The page you requested does not exist<br>or has been moved<p><small><a href=/>Main Page</a>
 iShares URTH Holdings: HTTP 200, 1548005 Zeichen, Anfang: <!DOCTYPE html> | <html xmlns="http://www.w3.org/1999/xhtml" prefix="og: http://ogp.me/ns#" lang="en-US" xml:lang="en-US"> | <head> | <link rel="preload" href="/blk-one02-c-assets/include/bundles/minified-f3f32b83cc55b2b2498a8559c16dcb9.css" as="style" /> | <link rel="preload" href="/blk-one02-c-assets/incl
+
+== Nasdaq-100 über Nasdaq-Schnittstelle
+api.nasdaq.com FEHLER ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=40)
+
+== iShares MSCI World: Download-Link auf der Produktseite suchen
+Produktseite HTTP 200 1821247 Zeichen
+  kein CSV-Link gefunden
+
+== Yahoo: Felder und Dauerlast (40 Aufrufe)
+SAP.DE meta: {'currency': 'EUR', 'symbol': 'SAP.DE', 'regularMarketPrice': 195.64, 'chartPreviousClose': 183.68, 'previousClose': None, 'regularMarketTime': 1795797560, 'exchangeName': 'GER'}
+Yahoo 40 Aufrufe in 28 s, Statuscodes: {200: 39, 404: 1}
