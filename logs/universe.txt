@@ -1,0 +1,4 @@
+Nasdaq-100 nicht lesbar aus https://en.wikipedia.org/wiki/Nasdaq-100 - RuntimeError Tabelle mit Spalte Ticker nicht gefunden
+Nasdaq-100 nicht lesbar aus https://en.wikipedia.org/wiki/List_of_Nasdaq-100_companies - HTTPError 404 Client Error: Not Found for url: https://en.wikipedia.org/wiki/List_of_Nasdaq-100_companies
+WARNUNG: Nasdaq-100 nicht gefunden, es gibt nur S&P 500 und ETFs.
+S&P 500: 503, Nasdaq-100: 0, gesamt mit ETFs: 612
