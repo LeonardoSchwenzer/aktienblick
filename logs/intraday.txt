@@ -1,0 +1,11 @@
+TSLA: 43 Punkte am 2026-11-27 (America/New_York), erster 386.75, letzter 400.23, Vortag 380.14 USD
+NVDA: 43 Punkte am 2026-11-27 (America/New_York), erster 147.72, letzter 149.85, Vortag 149.3 USD
+AMD: 43 Punkte am 2026-11-27 (America/New_York), erster 411.33, letzter 424.88, Vortag 406.03 USD
+NVO: 41 Punkte am 2026-11-27 (America/New_York), erster 40.83, letzter 41.15, Vortag 40.97 USD
+V: 41 Punkte am 2026-11-27 (America/New_York), erster 426.6, letzter 429.56, Vortag 424.39 USD
+MA: 41 Punkte am 2026-11-27 (America/New_York), erster 662.83, letzter 666.96, Vortag 659.97 USD
+MCD: 41 Punkte am 2026-11-27 (America/New_York), erster 282.76, letzter 282.62, Vortag 283.5 USD
+NKE: 41 Punkte am 2026-11-27 (America/New_York), erster 37.03, letzter 37.34, Vortag 36.66 USD
+ANT: 43 Punkte am 2026-11-27 (America/New_York), erster 85.65, letzter 91.55, Vortag 82.79 USD
+FTG.VI: 17 Punkte am 2026-11-27 (Europe/Amsterdam), erster 81.2, letzter 81.8, Vortag 82.8 EUR
+fertig: 10 von 10 Aktien; ohne Daten: keine
