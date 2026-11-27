@@ -1,0 +1,36 @@
+:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}
+
+/* ---- Neu: Suche, Filter, Liste ---- */
+.controls { display: grid; gap: 10px; margin: 16px 0 8px; }
+.search { width: 100%; font: 400 16px var(--font-body); padding: 11px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--ink); }
+.search::placeholder { color: var(--ink-2); }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chips button { font: 500 13px/1 var(--font-body); padding: 8px 12px; border: 1px solid var(--line); border-radius: 99px; background: var(--surface); color: var(--ink-2); cursor: pointer; }
+.chips button[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+.rows { margin-top: 8px; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.row { display: grid; grid-template-columns: 4rem minmax(0, 1fr) auto; grid-template-areas: "tk nm px" ". sg sg"; gap: 4px 10px; align-items: center; padding: 10px 12px; border-top: 1px solid var(--line); color: inherit; text-decoration: none; }
+.row:first-child { border-top: 0; }
+.row:hover { background: var(--surface-2); }
+.r-tk { grid-area: tk; font: 500 13px var(--font-mono); }
+.r-nm { grid-area: nm; min-width: 0; overflow-wrap: anywhere; }
+.r-nm small { display: block; color: var(--ink-2); font-size: 12px; }
+.r-px { grid-area: px; font: 500 14px var(--font-mono); text-align: right; white-space: nowrap; }
+.r-px small { display: block; font: 500 12px var(--font-mono); color: var(--tc); }
+.sg { grid-area: sg; display: grid; grid-template-columns: repeat(5, 3.2rem); gap: 3px; height: 6px; }
+.sg i { display: block; border-radius: 2px; background: var(--tc); }
+@media (min-width: 760px) {
+  .row { grid-template-columns: 4.6rem minmax(0, 1fr) 8rem 12rem; grid-template-areas: "tk nm px sg"; }
+  .sg { grid-template-columns: repeat(5, 1fr); }
+}
+.more { display: block; width: 100%; padding: 12px; border: 0; border-top: 1px solid var(--line); background: var(--surface); color: var(--accent); font: 500 14px var(--font-body); cursor: pointer; }
+.more:hover { background: var(--surface-2); }
+.count { font-size: 13px; color: var(--ink-2); margin: 8px 2px 0; }
+.stack { display: flex; gap: 2px; height: 14px; border-radius: 3px; overflow: hidden; margin: 10px 0 8px; }
+.stack i { display: block; min-width: 2px; }
+.seg-sb { background: var(--pos); } .seg-b { background: var(--pos); opacity: 0.6; }
+.seg-h { background: var(--neu); }
+.seg-s { background: var(--neg); opacity: 0.6; } .seg-ss { background: var(--neg); }
+.stackleg { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; font-size: 12px; color: var(--ink-2); list-style: none; margin: 0; padding: 0; }
+.stackleg b { display: block; font: 500 14px var(--font-mono); color: var(--ink); }
+.d-chg { font: 500 15px var(--font-mono); color: var(--tc); }
+.rc-vals.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }

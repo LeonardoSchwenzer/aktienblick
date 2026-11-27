@@ -94,6 +94,18 @@ def probe_more():
     except Exception as exc:  # noqa: BLE001
         log("api.nasdaq.com FEHLER", type(exc).__name__, str(exc)[:150])
 
+    section("Nasdaq-100: Alternativseite")
+    try:
+        import pandas as pd
+        r = requests.get("https://en.wikipedia.org/wiki/List_of_Nasdaq-100_companies", headers={"User-Agent": UA}, timeout=40)
+        log("List_of_Nasdaq-100_companies HTTP", r.status_code)
+        for i, t in enumerate(pd.read_html(io.StringIO(r.text))):
+            cols = [str(c[-1]) if isinstance(c, tuple) else str(c) for c in t.columns]
+            if len(t) >= 80:
+                log(f"  Tabelle {i}: {len(t)} Zeilen, Spalten {cols[:6]}")
+    except Exception as exc:  # noqa: BLE001
+        log("Alternativseite FEHLER", type(exc).__name__, str(exc)[:150])
+
     section("iShares MSCI World: Download-Link auf der Produktseite suchen")
     try:
         r = requests.get("https://www.ishares.com/us/products/239696/ishares-msci-world-etf",
@@ -104,6 +116,8 @@ def probe_more():
             log("  Link:", link[:300])
         if not links:
             log("  kein CSV-Link gefunden")
+            for mt in list(re.finditer(r'.{80}(?:fileType|\\.ajax|holdings).{100}', r.text))[:8]:
+                log("  Muster:", mt.group(0).replace("\n", " ")[:220])
     except Exception as exc:  # noqa: BLE001
         log("iShares FEHLER", type(exc).__name__, str(exc)[:150])
 
@@ -117,6 +131,13 @@ def probe_more():
         log("SAP.DE meta:", keep)
     except Exception as exc:  # noqa: BLE001
         log("Yahoo meta FEHLER", type(exc).__name__, str(exc)[:150])
+    for sy in ("SAP.DE", "7203.T"):
+        try:
+            meta = requests.get(f"https://query1.finance.yahoo.com/v8/finance/chart/{sy}?range=1d&interval=1d",
+                                headers={"User-Agent": UA}, timeout=30).json()["chart"]["result"][0]["meta"]
+            log(f"{sy} (range=1d):", {k: meta.get(k) for k in ("regularMarketPrice", "chartPreviousClose", "previousClose")})
+        except Exception as exc:  # noqa: BLE001
+            log(sy, "FEHLER", type(exc).__name__)
     syms = ["SAP.DE", "SIE.DE", "ALV.DE", "MC.PA", "OR.PA", "AIR.PA", "NESN.SW", "ROG.SW", "NOVN.SW", "ASML.AS",
             "ULVR.L", "SHEL.L", "AZN.L", "HSBA.L", "7203.T", "6758.T", "9984.T", "0700.HK", "9988.HK", "BHP.AX",
             "CBA.AX", "RY.TO", "SHOP.TO", "TD.TO", "NOVO-B.CO", "VOLV-B.ST", "ERIC-B.ST", "ENEL.MI", "ISP.MI", "SAN.MC",

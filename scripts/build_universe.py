@@ -12,7 +12,7 @@ import requests
 from common import DATA, UA, load, log, now_iso, save
 
 WIKI_SP = "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
-WIKI_NDX = "https://en.wikipedia.org/wiki/Nasdaq-100"
+NDX_URLS = ["https://en.wikipedia.org/wiki/Nasdaq-100", "https://en.wikipedia.org/wiki/List_of_Nasdaq-100_companies"]
 NO_QUOTE = {"FTG"}  # Fit Group (Wien): Finnhub deckt die Börse gratis nicht ab
 
 
@@ -46,6 +46,16 @@ def parse_index(tabs, sym_col, min_rows, max_rows):
                              "sec": str(r[sec_col]).strip() if sec_col else ""})
             return rows
     raise RuntimeError(f"Tabelle mit Spalte {sym_col} nicht gefunden")
+
+
+def fetch_ndx():
+    for url in NDX_URLS:
+        try:
+            return parse_index(tables(url), "Ticker", 90, 130)
+        except Exception as exc:  # noqa: BLE001
+            log("Nasdaq-100 nicht lesbar aus", url, "-", type(exc).__name__, str(exc)[:100])
+    log("WARNUNG: Nasdaq-100 nicht gefunden, es gibt nur S&P 500 und ETFs.")
+    return []
 
 
 def etf_list():
@@ -82,7 +92,7 @@ def merge(sp, ndx, etfs, curated_stocks):
 
 def build():
     sp = parse_index(tables(WIKI_SP), "Symbol", 400, 600)
-    ndx = parse_index(tables(WIKI_NDX), "Ticker", 90, 130)
+    ndx = fetch_ndx()
     curated = (load("curated.json", {"stocks": []}) or {}).get("stocks", [])
     items = merge(sp, ndx, etf_list(), curated)
     log(f"S&P 500: {len(sp)}, Nasdaq-100: {len(ndx)}, gesamt mit ETFs: {len(items)}")
