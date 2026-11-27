@@ -1,0 +1,67 @@
+name: quotes-and-deploy
+
+# Holt stündlich neue Kurse und veröffentlicht die Seite auf GitHub Pages.
+# Mo-Fr, 06:17 bis 22:17 UTC (US-Börse und Europa). Außerdem per Hand oder über .trigger/quotes.
+on:
+  schedule:
+    - cron: '17 6-22 * * 1-5'
+  workflow_dispatch:
+  push:
+    paths:
+      - '.trigger/quotes'
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Pakete installieren
+        run: pip install requests pandas lxml
+      - name: Universum (nur falls es fehlt)
+        run: python scripts/build_universe.py --if-missing
+      - name: Kurse holen
+        shell: bash
+        env:
+          FINNHUB_KEY: ${{ secrets.FINNHUB_KEY }}
+        run: python scripts/update_quotes.py 2>&1 | tee logs/quotes.txt
+      - name: Seite zusammenstellen
+        run: |
+          mkdir _site
+          cp index.html style.css app.js _site/
+          cp -r data _site/data
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - name: Log speichern (nur bei Handstart)
+        if: always() && github.event_name != 'schedule'
+        run: |
+          git config user.name "aktienblick-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add logs/quotes.txt
+          git diff --cached --quiet || git commit -m "Kurse-Log"
+          git pull --rebase origin main
+          git push
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

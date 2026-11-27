@@ -1,0 +1,52 @@
+name: daily-fundamentals
+
+# Holt täglich Kennzahlen, Analystenurteile und Quartalsüberraschungen (dauert ca. 40 Minuten)
+# und baut die Titelliste neu. Dienstag bis Samstag, 03:40 UTC (nach dem US-Börsenschluss).
+# Außerdem per Hand oder über .trigger/daily.
+on:
+  schedule:
+    - cron: '40 3 * * 2-6'
+  workflow_dispatch:
+  push:
+    paths:
+      - '.trigger/daily'
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: repo-writes
+  cancel-in-progress: false
+
+jobs:
+  fundamentals:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Pakete installieren
+        run: pip install requests pandas lxml
+      - name: Universum neu bauen
+        run: python scripts/build_universe.py
+      - name: Kennzahlen holen
+        shell: bash
+        env:
+          FINNHUB_KEY: ${{ secrets.FINNHUB_KEY }}
+        run: python scripts/update_fundamentals.py 2>&1 | tee logs/fundamentals.txt
+      - name: Ergebnis speichern
+        if: always()
+        run: |
+          git config user.name "aktienblick-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/universe.json data/fundamentals.json logs/fundamentals.txt
+          git diff --cached --quiet || git commit -m "Tägliche Kennzahlen"
+          git pull --rebase origin main
+          git push
+      - name: Seite neu veröffentlichen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run quotes.yml

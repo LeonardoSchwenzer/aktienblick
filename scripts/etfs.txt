@@ -1,0 +1,107 @@
+SPY|SPDR S&P 500 ETF Trust
+IVV|iShares Core S&P 500 ETF
+VOO|Vanguard S&P 500 ETF
+VTI|Vanguard Total Stock Market ETF
+QQQ|Invesco QQQ Trust
+VUG|Vanguard Growth ETF
+VEA|Vanguard FTSE Developed Markets ETF
+VTV|Vanguard Value ETF
+IEFA|iShares Core MSCI EAFE ETF
+BND|Vanguard Total Bond Market ETF
+AGG|iShares Core U.S. Aggregate Bond ETF
+GLD|SPDR Gold Shares
+IWF|iShares Russell 1000 Growth ETF
+IEMG|iShares Core MSCI Emerging Markets ETF
+VWO|Vanguard FTSE Emerging Markets ETF
+VXUS|Vanguard Total International Stock ETF
+IJH|iShares Core S&P Mid-Cap ETF
+IJR|iShares Core S&P Small-Cap ETF
+VIG|Vanguard Dividend Appreciation ETF
+IWM|iShares Russell 2000 ETF
+SCHD|Schwab U.S. Dividend Equity ETF
+VGT|Vanguard Information Technology ETF
+XLK|Technology Select Sector SPDR Fund
+VNQ|Vanguard Real Estate ETF
+XLF|Financial Select Sector SPDR Fund
+VYM|Vanguard High Dividend Yield ETF
+IWD|iShares Russell 1000 Value ETF
+ITOT|iShares Core S&P Total U.S. Stock Market ETF
+SCHX|Schwab U.S. Large-Cap ETF
+QQQM|Invesco NASDAQ 100 ETF
+SPLG|SPDR Portfolio S&P 500 ETF
+RSP|Invesco S&P 500 Equal Weight ETF
+DIA|SPDR Dow Jones Industrial Average ETF Trust
+MDY|SPDR S&P MidCap 400 ETF Trust
+IVW|iShares S&P 500 Growth ETF
+IVE|iShares S&P 500 Value ETF
+SCHG|Schwab U.S. Large-Cap Growth ETF
+VB|Vanguard Small-Cap ETF
+VO|Vanguard Mid-Cap ETF
+VBR|Vanguard Small-Cap Value ETF
+BNDX|Vanguard Total International Bond ETF
+TLT|iShares 20+ Year Treasury Bond ETF
+IEF|iShares 7-10 Year Treasury Bond ETF
+SHY|iShares 1-3 Year Treasury Bond ETF
+LQD|iShares iBoxx $ Investment Grade Corporate Bond ETF
+HYG|iShares iBoxx $ High Yield Corporate Bond ETF
+JNK|SPDR Bloomberg High Yield Bond ETF
+TIP|iShares TIPS Bond ETF
+MBB|iShares MBS ETF
+BSV|Vanguard Short-Term Bond ETF
+BIV|Vanguard Intermediate-Term Bond ETF
+VCIT|Vanguard Intermediate-Term Corporate Bond ETF
+VCSH|Vanguard Short-Term Corporate Bond ETF
+SCHB|Schwab U.S. Broad Market ETF
+SCHF|Schwab International Equity ETF
+EFA|iShares MSCI EAFE ETF
+EEM|iShares MSCI Emerging Markets ETF
+IXUS|iShares Core MSCI Total International Stock ETF
+ACWI|iShares MSCI ACWI ETF
+VT|Vanguard Total World Stock ETF
+URTH|iShares MSCI World ETF
+SLV|iShares Silver Trust
+USO|United States Oil Fund
+IAU|iShares Gold Trust
+GDX|VanEck Gold Miners ETF
+XLE|Energy Select Sector SPDR Fund
+XLV|Health Care Select Sector SPDR Fund
+XLY|Consumer Discretionary Select Sector SPDR Fund
+XLP|Consumer Staples Select Sector SPDR Fund
+XLI|Industrial Select Sector SPDR Fund
+XLU|Utilities Select Sector SPDR Fund
+XLB|Materials Select Sector SPDR Fund
+XLRE|Real Estate Select Sector SPDR Fund
+XLC|Communication Services Select Sector SPDR Fund
+SMH|VanEck Semiconductor ETF
+SOXX|iShares Semiconductor ETF
+ARKK|ARK Innovation ETF
+IBB|iShares Biotechnology ETF
+XBI|SPDR S&P Biotech ETF
+KRE|SPDR S&P Regional Banking ETF
+ITB|iShares U.S. Home Construction ETF
+VHT|Vanguard Health Care ETF
+VDC|Vanguard Consumer Staples ETF
+VIS|Vanguard Industrials ETF
+VPU|Vanguard Utilities ETF
+VOX|Vanguard Communication Services ETF
+VCR|Vanguard Consumer Discretionary ETF
+VFH|Vanguard Financials ETF
+VDE|Vanguard Energy ETF
+VAW|Vanguard Materials ETF
+EWJ|iShares MSCI Japan ETF
+EWZ|iShares MSCI Brazil ETF
+FXI|iShares China Large-Cap ETF
+MCHI|iShares MSCI China ETF
+INDA|iShares MSCI India ETF
+EWG|iShares MSCI Germany ETF
+EWU|iShares MSCI United Kingdom ETF
+EWC|iShares MSCI Canada ETF
+IBIT|iShares Bitcoin Trust ETF
+FBTC|Fidelity Wise Origin Bitcoin Fund
+JEPI|JPMorgan Equity Premium Income ETF
+JEPQ|JPMorgan Nasdaq Equity Premium Income ETF
+DGRO|iShares Core Dividend Growth ETF
+SPYG|SPDR Portfolio S&P 500 Growth ETF
+SPYV|SPDR Portfolio S&P 500 Value ETF
+VTEB|Vanguard Tax-Exempt Bond ETF
+MUB|iShares National Muni Bond ETF

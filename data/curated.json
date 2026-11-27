@@ -1,0 +1,1439 @@
+{
+ "schema": 1,
+ "updated": "2026-11-25",
+ "note": "Recherchestand, keine Echtzeitkurse",
+ "stocks": [
+  {
+   "id": "tsla",
+   "tk": "TSLA",
+   "name": "Tesla",
+   "ex": "NASDAQ",
+   "cur": "USD",
+   "sector": "Elektroautos · Energiespeicher · Robotaxi/KI",
+   "price": 345.82,
+   "pdate": "2026-11-20",
+   "psrc": "Investing.com",
+   "est": false,
+   "t": {
+    "avg": 412.48,
+    "low": 128.11,
+    "high": 600,
+    "basis": "Ø-Ziel laut Investing.com; Spanne vom niedrigsten bis zum höchsten Einzelziel."
+   },
+   "cs": {
+    "label": "Halten (Hold)",
+    "tone": "neu",
+    "note": "Kauf-, Halte- und Verkaufsurteile mischen sich, ca. 43–45 Analysten."
+   },
+   "growth": {
+    "big": "Rekordumsatz",
+    "sub": "Betriebsgewinn aber −56 % ggü. Vorjahr",
+    "tone": "neu"
+   },
+   "val": {
+    "big": "KGV > 250",
+    "sub": "sehr hoch (ttm, Stand 31.07.)",
+    "tone": "neg"
+   },
+   "q": {
+    "v": "m",
+    "head": "EPS leicht besser, Gewinn −56 %",
+    "period": "Q3 2026",
+    "date": "2026-10-21",
+    "rows": [
+     {
+      "k": "Ergebnis je Aktie (bereinigt)",
+      "a": "0,48 $",
+      "e": "0,45 $",
+      "r": "beat"
+     },
+     {
+      "k": "Umsatz",
+      "a": "Rekord (ohne %-Angabe)",
+      "e": "in etwa wie erwartet",
+      "r": "inl"
+     },
+     {
+      "k": "Operativer Gewinn",
+      "a": "−56 % ggü. Vorjahr",
+      "e": "",
+      "r": "bad"
+     },
+     {
+      "k": "Free Cashflow",
+      "a": "ca. +1,5 Mrd. $",
+      "e": "−4,4 Mrd. $",
+      "r": "beat"
+     }
+    ],
+    "bullets": [
+     "Die Berichte widersprechen sich: TIKR meldet einen EPS-Beat, andere Quellen sprechen von einem Verfehlen. Bär-Analyst Gordon Johnson (GLJ) führt das Ergebnis auf 447 Mio. $ Zollerleichterung zurück.",
+     "Die Aktie gab nachbörslich um gut 3 % nach; danach hoben mehrere Analysten ihre Ziele an (z. B. Mizuho auf 485 $).",
+     "Die Ausgaben für KI und Produktion sollen 2026 deutlich steigen."
+    ]
+   },
+   "kpi": [
+    [
+     "52-Wochen-Spanne",
+     "297 $ – 499 $ (Stand 31.07.)"
+    ],
+    [
+     "KGV (ttm)",
+     "ca. 288 (Stand 31.07.)"
+    ],
+    [
+     "Analysten",
+     "43–45 (S&P Global / MarketBeat)"
+    ]
+   ],
+   "an": [
+    {
+     "f": "Wedbush",
+     "r": "Outperform",
+     "pt": 600
+    },
+    {
+     "f": "Baird",
+     "r": "Outperform",
+     "pt": 548
+    },
+    {
+     "f": "RBC",
+     "r": "Outperform",
+     "pt": 500
+    },
+    {
+     "f": "Mizuho",
+     "r": "Buy",
+     "pt": 485
+    },
+    {
+     "f": "Morgan Stanley",
+     "r": "Equal Weight",
+     "pt": 410
+    },
+    {
+     "f": "Goldman Sachs",
+     "r": "Neutral",
+     "pt": 400
+    },
+    {
+     "f": "UBS",
+     "r": "Sell",
+     "pt": 247
+    }
+   ],
+   "pros": [
+    "Bessere Cashflow-Zahlen als erwartet (+1,5 Mrd. $ statt −4,4 Mrd. $).",
+    "FSD-Nutzung und Fahrzeugnachfrage laut Bank of America positiv.",
+    "Cybercab, Semi und Megapack 3 sollen 2026 in Serie gehen (Goldman-Notiz)."
+   ],
+   "risks": [
+    "Sehr hohe Bewertung, Gewinn schrumpft (operativ −56 %).",
+    "Gespräche über einen Zusammenschluss mit SpaceX könnten die Aktie belasten (Bank of America).",
+    "Stark gestiegene Investitionen in KI und Produktion.",
+    "Analysten sind uneins: Ziele von 247 $ bis 600 $."
+   ],
+   "src": [
+    [
+     "Investing.com: Kurs und Kursziele",
+     "https://uk.investing.com/equities/tesla-motors"
+    ],
+    [
+     "TIKR: Q3-Zahlen und Kursreaktion",
+     "https://www.tikr.com/blog/tesla-stock-slides-after-hours-q3-earnings-revenue-beat"
+    ],
+    [
+     "Beinsure: Kursziele und Betriebsgewinn",
+     "https://beinsure.com/news/tesla-stock-forecast-robotaxi-gains-meet-spacex-merger-risk/"
+    ],
+    [
+     "Benzinga: Cashflow und Analysten",
+     "https://www.benzinga.com/node/62529990"
+    ]
+   ]
+  },
+  {
+   "id": "nvda",
+   "tk": "NVDA",
+   "name": "Nvidia",
+   "ex": "NASDAQ",
+   "cur": "USD",
+   "sector": "KI-Chips · Rechenzentren",
+   "price": 195,
+   "pdate": "2026-11-23",
+   "psrc": "Schätzung",
+   "est": true,
+   "pnote": "Geschätzt: Schlusskurs 18.11. ca. 151 $ (abgeleitet aus TIKR) plus ca. 28 % Eröffnungssprung am 23.11. nach Huangs Rückkehr (Reuters). Der echte Schlusskurs wurde nicht gefunden.",
+   "t": {
+    "avg": 251,
+    "low": 185,
+    "high": 293,
+    "basis": "Ø-Ziel laut TIKR (ca. 18.11.); Spanne aus genannten Einzelzielen (Melius 185 $ bis Wedbush 293 $). Nach der Rückkehr von Huang können die Ziele wieder steigen."
+   },
+   "cs": {
+    "label": "Starker Kauf",
+    "tone": "pos",
+    "note": "Konsens „Strong Buy“ bei 49 Analysten (Barchart); nach dem CEO-Rücktritt senkten einige ihre Ziele."
+   },
+   "growth": {
+    "big": "+103 %",
+    "sub": "Umsatz Q3 GJ27 ggü. Vorjahr",
+    "tone": "pos"
+   },
+   "val": {
+    "big": "KGV ≈ 12",
+    "sub": "Forward, geschätzt: 195 $ ÷ EPS 16,24 $ (GJ28)",
+    "tone": "pos"
+   },
+   "q": {
+    "v": "sp",
+    "head": "Umsatz +103 %, Ausblick hoch",
+    "period": "Q3 Geschäftsjahr 2027",
+    "date": "2026-11-17",
+    "rows": [
+     {
+      "k": "Umsatz",
+      "a": "115,8 Mrd. $ (+103 %)",
+      "e": "über Konsens",
+      "r": "beat"
+     },
+     {
+      "k": "Ergebnis je Aktie (non-GAAP)",
+      "a": "2,68 $ (+111 %)",
+      "e": "über Konsens",
+      "r": "beat"
+     },
+     {
+      "k": "Rechenzentrum",
+      "a": "107,6 Mrd. $ (+110 %)",
+      "e": "",
+      "r": "good"
+     },
+     {
+      "k": "Ausblick Q4 (Umsatz)",
+      "a": "ca. 130 Mrd. $ (Mitte)",
+      "e": "",
+      "r": "good"
+     },
+     {
+      "k": "Wachstum Geschäftsjahr 2028",
+      "a": "ca. +75 %",
+      "e": "zuvor +70 %",
+      "r": "good"
+     },
+     {
+      "k": "Bruttomarge",
+      "a": "74,8 % (GAAP)",
+      "e": "Q4-Ziel 71–72 %",
+      "r": "watch"
+     }
+    ],
+    "bullets": [
+     "Vera Rubin brachte im ersten Quartal fast 20 Mrd. $ Umsatz.",
+     "Es war die erste Zahlenvorlage nach Huangs Rücktritt am 12.11.; am 23.11. setzte der Verwaltungsrat ihn einstimmig wieder ein.",
+     "Im Quartal flossen 28,1 Mrd. $ an Aktionäre zurück (Rückkäufe und Dividenden)."
+    ]
+   },
+   "kpi": [
+    [
+     "Schlusskurs 17.11.",
+     "155,46 $"
+    ],
+    [
+     "Hoch Mitte Oktober",
+     "214,13 $"
+    ],
+    [
+     "Dividende",
+     "0,25 $ pro Quartal"
+    ],
+    [
+     "EPS-Konsens Geschäftsjahr 2028",
+     "16,24 $ (TIKR)"
+    ]
+   ],
+   "an": [
+    {
+     "f": "Wedbush",
+     "r": "Outperform",
+     "pt": 293
+    },
+    {
+     "f": "Bank of America",
+     "r": "Buy",
+     "pt": 280
+    },
+    {
+     "f": "UBS (vor den Zahlen)",
+     "r": "Buy",
+     "pt": 220
+    },
+    {
+     "f": "Mizuho",
+     "r": "Outperform",
+     "pt": 220
+    },
+    {
+     "f": "Barclays",
+     "r": "Overweight",
+     "pt": 210
+    },
+    {
+     "f": "Evercore ISI",
+     "r": "In Line",
+     "pt": 186
+    },
+    {
+     "f": "Melius Research",
+     "r": "–",
+     "pt": 185
+    }
+   ],
+   "pros": [
+    "Rekordquartal und angehobene Wachstumsprognose für das Geschäftsjahr 2028.",
+    "Starke Nachfrage nach Vera Rubin; CPUs als zweites Standbein (Ziel laut TheStreet: Umsatz verdoppelt sich).",
+    "Niedrigstes Forward-KGV seit fünf Jahren (TIKR, bei ca. 151 $)."
+   ],
+   "risks": [
+    "Führung: Huang trat am 12.11. zurück und kam am 23.11. zurück; eine unabhängige Untersuchung läuft weiter.",
+    "Exportkontrollen und China (neue US-Chip-Regel).",
+    "Höhere Speicherpreise drücken die Marge (Q4-Ziel 71–72 %).",
+    "Sehr schwankend: ca. −28 % von Mitte Oktober bis 17.11., dann ca. +28 % zur Eröffnung am 23.11."
+   ],
+   "src": [
+    [
+     "Zacks: Q3-Zahlen im Detail",
+     "https://www.zacks.com/stock/news/3031586/nvidia-q3-earnings-beat-on-data-center-demand-rubin-ramp-up"
+    ],
+    [
+     "TIKR: Kursziel-Durchschnitt",
+     "https://www.tikr.com/fr/blog/is-summit-insights-wrong-to-give-up-on-nvidia-wall-street-still-sees-251"
+    ],
+    [
+     "Al Jazeera: Huang kehrt zurück",
+     "https://www.aljazeera.com/economy/2026/11/23/nvidia-board-reinstates-jensen-huang-as-ceo"
+    ],
+    [
+     "Business Standard: Kurssprung am 23.11.",
+     "https://www.business-standard.com/world-news/nvidia-stock-skyrockets-31-as-board-reinstates-jensen-huang-as-ceo-126112301215_1.html"
+    ],
+    [
+     "Stocktwits: Schlusskurs 17.11.",
+     "https://stocktwits.com/news-articles/markets/equity/nvda-premarket-nvidia-leadership-decision-remains-in-limbo/cNbgbVYR9Lg"
+    ]
+   ]
+  },
+  {
+   "id": "amd",
+   "tk": "AMD",
+   "name": "AMD",
+   "ex": "NASDAQ",
+   "cur": "USD",
+   "sector": "Prozessoren · KI-Beschleuniger",
+   "price": 508.4,
+   "pdate": "2026-11-02",
+   "psrc": "StockStory",
+   "est": false,
+   "pnote": "Kurs vor den Q3-Zahlen vom 3.11. Seitdem stieg die Aktie zunächst, am 23.11. legte sie laut Reuters um 6 % zu.",
+   "t": {
+    "avg": 640.21,
+    "low": 600,
+    "high": 700,
+    "basis": "Ø-Ziel laut StockStory (2.11.); Spanne aus genannten Zielen (Davidson 600 $, Cantor und Rosenblatt 700 $)."
+   },
+   "cs": {
+    "label": "Überwiegend Kaufen",
+    "tone": "pos",
+    "note": "Davidson, Cantor und Rosenblatt bullisch; RBC hält die Aktie nach dem Lauf für fair bewertet."
+   },
+   "growth": {
+    "big": "+44,7 %",
+    "sub": "Umsatz Q3 2026 ggü. Vorjahr",
+    "tone": "pos"
+   },
+   "val": {
+    "big": "KGV ≈ 30",
+    "sub": "Forward auf EPS 2027e ≈ 17 $ (abgeleitet, grob)",
+    "tone": "neu"
+   },
+   "q": {
+    "v": "p",
+    "head": "Umsatz & EPS über Plan",
+    "period": "Q3 2026",
+    "date": "2026-11-03",
+    "rows": [
+     {
+      "k": "Umsatz",
+      "a": "13,38 Mrd. $ (+44,7 %)",
+      "e": "13,09–13,12 Mrd. $",
+      "r": "beat"
+     },
+     {
+      "k": "Ergebnis je Aktie (non-GAAP)",
+      "a": "2,09 $",
+      "e": "1,94 $",
+      "r": "beat"
+     },
+     {
+      "k": "Rechenzentrum",
+      "a": "fast verdoppelt",
+      "e": "",
+      "r": "good"
+     },
+     {
+      "k": "Lagerbestand",
+      "a": "gestiegen",
+      "e": "",
+      "r": "watch"
+     }
+    ],
+    "bullets": [
+     "Venice, die sechste EPYC-Server-Generation, und der Anlauf von Helios gelten als Treiber für 2027.",
+     "Vor den Zahlen war die Aktie in einem Monat um 27 % gefallen, im Jahr aber +129 %."
+    ]
+   },
+   "kpi": [
+    [
+     "Marktkapitalisierung",
+     "ca. 790 Mrd. $"
+    ],
+    [
+     "Seit Jahresbeginn (3.11.)",
+     "+129 %"
+    ],
+    [
+     "Letzter Monat (3.11.)",
+     "−27 %"
+    ],
+    [
+     "Davidson-Bewertung",
+     "35 × EPS 2027"
+    ]
+   ],
+   "an": [
+    {
+     "f": "Cantor Fitzgerald",
+     "r": "–",
+     "pt": 700
+    },
+    {
+     "f": "Rosenblatt",
+     "r": "–",
+     "pt": 700
+    },
+    {
+     "f": "Davidson",
+     "r": "Buy",
+     "pt": 600
+    }
+   ],
+   "pros": [
+    "Rechenzentrumsumsatz hat sich fast verdoppelt.",
+    "Neue Produkte: Helios-Racks und EPYC Venice.",
+    "Mehrere Analysten sehen 2028 Gewinnkraft für 700 $."
+   ],
+   "risks": [
+    "Sehr schwankend: −27 % in einem Monat, +129 % seit Jahresbeginn.",
+    "Lagerbestand gestiegen; die Liefermenge könnte zum Engpass werden.",
+    "Nach dem Lauf sieht RBC die Aktie als fair bewertet.",
+    "Stimmung für KI-Ausgaben bestimmt den Kurs mit."
+   ],
+   "src": [
+    [
+     "Earnings Whispers: Q3-Zahlen",
+     "https://www.earningswhispers.com/article/AMD/r1292"
+    ],
+    [
+     "StockStory: Vorschau, Ø-Ziel und Kurs",
+     "https://markets.financialcontent.com/stocks/article/stockstory-2026-11-2-amd-amd-q3-earnings-what-to-expect"
+    ],
+    [
+     "Longbridge: Analysten nach den Zahlen",
+     "https://longbridge.com/news/304326690"
+    ],
+    [
+     "StockStory: Q3-Überraschung",
+     "https://stockstory.org/us/stocks/nasdaq/amd/news/earnings/amd-nasdaqamd-surprises-with-q3-sales-stock-soars"
+    ]
+   ]
+  },
+  {
+   "id": "nvo",
+   "tk": "NVO",
+   "name": "Novo Nordisk",
+   "ex": "NYSE (ADR)",
+   "cur": "USD",
+   "sector": "Diabetes- und Adipositas-Medikamente",
+   "price": 37.82,
+   "pdate": "2026-11-20",
+   "psrc": "StockAnalysis",
+   "est": false,
+   "t": {
+    "avg": 45.73,
+    "low": 39.39,
+    "high": 64.02,
+    "basis": "Ø-Ziel laut S&P Global via StockAnalysis (13 Analysten, Ziele zuletzt am 4.11. aktualisiert)."
+   },
+   "cs": {
+    "label": "Halten (Hold)",
+    "tone": "neu",
+    "note": "13 Analysten laut S&P Global. Jefferies: Hold, 275 DKK."
+   },
+   "growth": {
+    "big": "+4 %",
+    "sub": "bereinigter Umsatz Q3; USA nur +1 %, Adipositas +22 %",
+    "tone": "neu"
+   },
+   "val": {
+    "big": "offen",
+    "sub": "keine belastbare KGV-Angabe gefunden",
+    "tone": "na"
+   },
+   "q": {
+    "v": "sp",
+    "head": "Beat, Prognose angehoben",
+    "period": "Q3 2026",
+    "date": "2026-11-04",
+    "rows": [
+     {
+      "k": "Umsatz (bereinigt)",
+      "a": "79,2 Mrd. DKK (+4 %)",
+      "e": "73,4 Mrd. DKK",
+      "r": "beat"
+     },
+     {
+      "k": "Operatives Ergebnis (bereinigt)",
+      "a": "31,7 Mrd. DKK (+27 % CER)",
+      "e": "28,9 Mrd. DKK",
+      "r": "beat"
+     },
+     {
+      "k": "Prognose 2026",
+      "a": "zum dritten Mal angehoben",
+      "e": "",
+      "r": "good"
+     },
+     {
+      "k": "USA / International",
+      "a": "+1 % / +8 %",
+      "e": "",
+      "r": "watch"
+     }
+    ],
+    "bullets": [
+     "Die Wegovy-Pille kam laut 247WallSt auf ca. 80 % der neuen US-Verschreibungen (NBRx) im Q3.",
+     "Ab 1.1.2027 senkt Novo die US-Listenpreise: Wegovy um ca. 50 %, Ozempic um ca. 35 %.",
+     "Die Netto-Preisabschläge für Wegovy lagen im Quartal bei 30–35 %. Ein Wechsel im Finanzvorstand dürfte laut Jefferies Debatten auslösen."
+    ]
+   },
+   "kpi": [
+    [
+     "Ø-Ziel / Median",
+     "45,73 $ / 43,70 $"
+    ],
+    [
+     "Höchstes / niedrigstes Ziel",
+     "64,02 $ / 39,39 $"
+    ],
+    [
+     "Reaktion auf Zahlen (4.11.)",
+     "+6,3 % auf 42,73 $"
+    ],
+    [
+     "Seitdem",
+     "ca. −11 % auf 37,82 $ (20.11.)"
+    ]
+   ],
+   "an": [
+    {
+     "f": "Jefferies",
+     "r": "Hold",
+     "pt": 275,
+     "cur": "DKK"
+    }
+   ],
+   "pros": [
+    "Erwartungen bei Umsatz und Ergebnis deutlich übertroffen, Prognose zum dritten Mal angehoben.",
+    "Wegovy-Pille mit starkem Start in den USA.",
+    "Europa und Kanada (EUCAN) wuchsen um 18 %."
+   ],
+   "risks": [
+    "Preisdruck in den USA: Wegovy-Netto-Abschläge 30–35 %, niedrigere Listenpreise ab 2027.",
+    "US-Geschäft wuchs nur um 1 %.",
+    "Wechsel im Finanzvorstand.",
+    "Die Aktie gab nach dem Kurssprung vom 4.11. wieder deutlich nach."
+   ],
+   "src": [
+    [
+     "StockAnalysis: Kurs und Kursziele",
+     "https://stockanalysis.com/stocks/nvo/forecast"
+    ],
+    [
+     "StockAnalysis: Q3-Bericht",
+     "https://stockanalysis.com/news/novo-nordisk-q3-2026-profit-beats-raises-outlook/"
+    ],
+    [
+     "Finviz: Prognose angehoben, Konsens-Vergleich",
+     "https://finviz.com/news/415434/novo-nordisk-raises-2026-guidance-as-obesity-drug-sales-rise-22-and-quarterly-earnings-beat-forecasts"
+    ],
+    [
+     "247WallSt: Wegovy-Pille",
+     "https://247wallst.com/investing/2026/11/04/novo-nordisk-stock-jumps-6-as-wegovy-hits-a-stunning-80-milestone/"
+    ]
+   ]
+  },
+  {
+   "id": "v",
+   "tk": "V",
+   "name": "Visa",
+   "ex": "NYSE",
+   "cur": "USD",
+   "sector": "Zahlungsnetzwerk",
+   "price": 420.42,
+   "pdate": "2026-11-03",
+   "psrc": "TIKR",
+   "est": false,
+   "t": {
+    "avg": 458.75,
+    "low": 427,
+    "high": 500,
+    "basis": "Mittelwert der 8 genannten Ziele nach den Q4-Zahlen. Das ist eine Stichprobe und kein offizieller Konsens."
+   },
+   "cs": {
+    "label": "Starker Kauf",
+    "tone": "pos",
+    "note": "Konsens „Strong Buy“: 36 von 40 Analysten raten zum Kauf (Investing.com, Stand 10.09.)."
+   },
+   "growth": {
+    "big": "+13 %",
+    "sub": "Nettoumsatz Q4 GJ26; Gesamtjahr +15 %",
+    "tone": "pos"
+   },
+   "val": {
+    "big": "KGV 28,3",
+    "sub": "Forward; 5-Jahres-Schnitt 26,6",
+    "tone": "neu"
+   },
+   "q": {
+    "v": "p",
+    "head": "Leichter Beat, Rekordjahr",
+    "period": "Q4 Geschäftsjahr 2026",
+    "date": "2026-10-27",
+    "rows": [
+     {
+      "k": "Nettoumsatz",
+      "a": "12,14 Mrd. $ (+13 %)",
+      "e": "12,08 Mrd. $",
+      "r": "beat"
+     },
+     {
+      "k": "Ergebnis je Aktie (bereinigt)",
+      "a": "3,48 $ (+17 %)",
+      "e": "3,44 $",
+      "r": "beat"
+     },
+     {
+      "k": "Kundenanreize",
+      "a": "5,1 Mrd. $ (+21 %)",
+      "e": "Q3: +18 %",
+      "r": "watch"
+     },
+     {
+      "k": "Ausblick GJ27",
+      "a": "Umsatz niedrig zweistellig, EPS +10 bis +13 %",
+      "e": "",
+      "r": "good"
+     }
+    ],
+    "bullets": [
+     "Das Gesamtjahr 2026 brachte 46 Mrd. $ Umsatz (+15 %), das stärkste Wachstum seit über 15 Jahren (ohne Corona-Erholung und Zukäufe).",
+     "Dienstleistungen (VAS) wuchsen um 31 %, das grenzüberschreitende Volumen um 14 %.",
+     "Die Dividende steigt um 16 % auf 0,78 $ pro Quartal."
+    ]
+   },
+   "kpi": [
+    [
+     "Rekordschlusskurs",
+     "425,51 $ (2.11.)"
+    ],
+    [
+     "EPS GJ26 / Konsens GJ27",
+     "13,27 $ / 15,02 $"
+    ],
+    [
+     "Aktienrückkauf Q4",
+     "4 Mrd. $"
+    ],
+    [
+     "Operative Marge",
+     "seit GJ2017 zwischen 64,7 % und 67,3 %"
+    ]
+   ],
+   "an": [
+    {
+     "f": "Cantor Fitzgerald",
+     "r": "Overweight",
+     "pt": 500
+    },
+    {
+     "f": "Piper Sandler",
+     "r": "Overweight",
+     "pt": 479
+    },
+    {
+     "f": "Morgan Stanley",
+     "r": "Overweight",
+     "pt": 471
+    },
+    {
+     "f": "Wells Fargo",
+     "r": "–",
+     "pt": 463
+    },
+    {
+     "f": "TD Cowen",
+     "r": "Buy",
+     "pt": 450
+    },
+    {
+     "f": "Oppenheimer",
+     "r": "Outperform",
+     "pt": 440
+    },
+    {
+     "f": "Mizuho",
+     "r": "–",
+     "pt": 440
+    },
+    {
+     "f": "Freedom Broker",
+     "r": "Hold",
+     "pt": 427
+    }
+   ],
+   "pros": [
+    "Stabil hohe Margen trotz wachsender Anreize.",
+    "Zahlungsvolumen und grenzüberschreitende Zahlungen wachsen kräftig.",
+    "Prognose für GJ27: Umsatz niedrig zweistellig, Dienstleistungen +20 bis +25 %."
+   ],
+   "risks": [
+    "Kundenanreize wachsen schneller (+21 %); 2027 stehen ca. 25 % des Volumens zur Vertragserneuerung an.",
+    "Bewertung über dem 5-Jahres-Schnitt, viel Gutes ist eingepreist.",
+    "Im Dezemberquartal fällt der FIFA-Effekt weg.",
+    "Regulierung und Kartellverfahren bleiben ein Dauerthema (allgemein)."
+   ],
+   "src": [
+    [
+     "Benzinga: Q4-Zahlen und Kursziele",
+     "https://www.benzinga.com/node/62652659"
+    ],
+    [
+     "Benzinga: Ausblick GJ27",
+     "https://www.benzinga.com/node/62656399"
+    ],
+    [
+     "TIKR: Anreize, Kurs und Bewertung",
+     "https://www.tikr.com/blog/visa-slipped-on-its-incentives-outlook-days-later-cantor-raised-its-target-to-500"
+    ],
+    [
+     "Investing.com: Analystenverteilung",
+     "https://uk.investing.com/equities/visa-inc"
+    ]
+   ]
+  },
+  {
+   "id": "ma",
+   "tk": "MA",
+   "name": "Mastercard",
+   "ex": "NYSE",
+   "cur": "USD",
+   "sector": "Zahlungsnetzwerk",
+   "price": 625.59,
+   "pdate": "2026-11-20",
+   "psrc": "StockAnalysis",
+   "est": false,
+   "t": {
+    "avg": 720.69,
+    "low": 550,
+    "high": 800,
+    "basis": "Ø-Ziel laut S&P Global via StockAnalysis (40 Analysten, Ziele zuletzt am 16.11. aktualisiert)."
+   },
+   "cs": {
+    "label": "Kaufen",
+    "tone": "pos",
+    "note": "Konsens „Buy“ bei 40 Analysten; eine Stimme rät nach den Q3-Zahlen weiter zu „Hold“ (535 $)."
+   },
+   "growth": {
+    "big": "+14 %",
+    "sub": "Nettoumsatz Q3 ggü. Vorjahr",
+    "tone": "pos"
+   },
+   "val": {
+    "big": "KGV ≈ 29",
+    "sub": "Forward 28,6 (Stand 14.08.)",
+    "tone": "neu"
+   },
+   "q": {
+    "v": "p",
+    "head": "Umsatz & EPS über Plan",
+    "period": "Q3 2026",
+    "date": "2026-10-29",
+    "rows": [
+     {
+      "k": "Nettoumsatz",
+      "a": "9,81 Mrd. $ (+14 %)",
+      "e": "+1,4 % über Konsens",
+      "r": "beat"
+     },
+     {
+      "k": "Ergebnis je Aktie (bereinigt)",
+      "a": "5,31 $ (+21 %)",
+      "e": "+3,3 % über Konsens",
+      "r": "beat"
+     },
+     {
+      "k": "Kaufvolumen",
+      "a": "+9 % (lokale Währung)",
+      "e": "",
+      "r": "good"
+     },
+     {
+      "k": "Ausblick 2026",
+      "a": "Umsatzwachstum bestätigt",
+      "e": "",
+      "r": "info"
+     }
+    ],
+    "bullets": [
+     "Die Aktie stieg um über 4 %, der beste Tag seit neun Monaten.",
+     "Goldman Sachs hob das Ziel auf 743 $ an; andere Häuser nennen bis zu 765 $.",
+     "Ausgegeben sind 3,8 Mrd. Mastercard- und Maestro-Karten."
+    ]
+   },
+   "kpi": [
+    [
+     "KGV (ttm)",
+     "ca. 31 (Stand 14.08.)"
+    ],
+    [
+     "Hoch (Stand 16.10.)",
+     "622,49 $; der Kurs liegt jetzt darüber"
+    ],
+    [
+     "Ergebnis je Aktie Q3 (GAAP)",
+     "5,28 $"
+    ]
+   ],
+   "an": [
+    {
+     "f": "Goldman Sachs",
+     "r": "Buy",
+     "pt": 743
+    }
+   ],
+   "pros": [
+    "Zweistelliges Umsatzwachstum und starkes Auslandsgeschäft.",
+    "Hohe Nachfrage nach Zusatzdiensten (Value-Added Services).",
+    "Ziele reichen bis 765 $, Ø-Ziel liegt ca. 15 % über dem Kurs."
+   ],
+   "risks": [
+    "Kurs nahe Allzeithoch, Bewertung ca. 29-faches Forward-KGV.",
+    "Abhängig vom Konsum und von Reisen (grenzüberschreitende Zahlungen).",
+    "Regulierung der Gebühren bleibt ein Dauerthema (allgemein)."
+   ],
+   "src": [
+    [
+     "StockAnalysis: Kurs und Kursziele",
+     "https://stockanalysis.com/stocks/ma/forecast/"
+    ],
+    [
+     "Stocktwits: Goldman und Kursreaktion",
+     "https://stocktwits.com/news-articles/markets/equity/ma-stock-clocks-best-day-in-9-months-goldman-sees-bull-case-intact/cZUhQRLR9Rj"
+    ],
+    [
+     "SEC-Meldung (8-K): Q3-Zahlen",
+     "https://last10k.com/sec-filings/ma/0001141391-26-000122.htm"
+    ],
+    [
+     "StockStory: Umsatz über Erwartung",
+     "https://stockstory.org/us/stocks/nyse/ma/news/earnings/mastercards-nysema-q3-2026-sales-top-estimates"
+    ]
+   ]
+  },
+  {
+   "id": "mcd",
+   "tk": "MCD",
+   "name": "McDonald's",
+   "ex": "NYSE",
+   "cur": "USD",
+   "sector": "Restaurants · Franchise",
+   "price": 276.52,
+   "pdate": "2026-11-06",
+   "psrc": "StockAnalysis",
+   "est": false,
+   "t": {
+    "avg": 299.52,
+    "low": 270,
+    "high": 315,
+    "basis": "Ø-Ziel laut StockAnalysis (34 Analysten, 6.11.); Spanne aus genannten Zielen (JPMorgan 270 $ bis Citi 315 $)."
+   },
+   "cs": {
+    "label": "Kaufen",
+    "tone": "pos",
+    "note": "Konsens „Buy“ bei 34 Analysten; viele Häuser stufen aber „Neutral“ ein."
+   },
+   "growth": {
+    "big": "+1 %",
+    "sub": "Umsatz Q3; weltweit vergleichbar +1,5 %",
+    "tone": "neg"
+   },
+   "val": {
+    "big": "KGV 20,8",
+    "sub": "Forward; ttm 21,9",
+    "tone": "neu"
+   },
+   "q": {
+    "v": "m",
+    "head": "EPS besser, Umsatz schwächer",
+    "period": "Q3 2026",
+    "date": "2026-11-04",
+    "rows": [
+     {
+      "k": "Ergebnis je Aktie (bereinigt)",
+      "a": "3,57 $ (+11 %)",
+      "e": "3,36–3,38 $",
+      "r": "beat"
+     },
+     {
+      "k": "Umsatz",
+      "a": "7,16 Mrd. $ (+1 %)",
+      "e": "7,28 Mrd. $",
+      "r": "miss"
+     },
+     {
+      "k": "Vergleichbare Umsätze weltweit",
+      "a": "+1,5 %",
+      "e": "Vorjahr +3,6 %",
+      "r": "watch"
+     },
+     {
+      "k": "Vergleichbare Umsätze USA",
+      "a": "−0,2 %",
+      "e": "−0,1 %",
+      "r": "miss"
+     }
+    ],
+    "bullets": [
+     "Es war der erste Rückgang in den USA nach fünf Wachstumsquartalen; im September drehte der Trend wieder ins Plus (RBC: auch im Oktober).",
+     "Der Finanzchef erwartet im Q4 keine Verbesserung der US-Zahlen gegenüber Q3.",
+     "Neueröffnungen 2026: ca. 2.500 brutto (zuvor 2.600), ca. 2.100 netto."
+    ]
+   },
+   "kpi": [
+    [
+     "Dividendenrendite",
+     "2,79 % (7,72 $ pro Jahr)"
+    ],
+    [
+     "Seit Jahresbeginn",
+     "ca. −11 %"
+    ],
+    [
+     "Franchise-Anteil",
+     "ca. 90 % der Restaurantmarge"
+    ]
+   ],
+   "an": [
+    {
+     "f": "Citi",
+     "r": "Buy",
+     "pt": 315
+    },
+    {
+     "f": "Oppenheimer",
+     "r": "Outperform",
+     "pt": 310
+    },
+    {
+     "f": "KeyBanc",
+     "r": "–",
+     "pt": 307
+    },
+    {
+     "f": "BTIG",
+     "r": "Buy",
+     "pt": 305
+    },
+    {
+     "f": "RBC Capital",
+     "r": "Sector Perform",
+     "pt": 300
+    },
+    {
+     "f": "Wells Fargo",
+     "r": "Overweight",
+     "pt": 300
+    },
+    {
+     "f": "Mizuho",
+     "r": "Neutral",
+     "pt": 280
+    },
+    {
+     "f": "Bernstein",
+     "r": "Market Perform",
+     "pt": 280
+    },
+    {
+     "f": "Baird",
+     "r": "Neutral",
+     "pt": 275
+    },
+    {
+     "f": "JPMorgan",
+     "r": "Overweight",
+     "pt": 270
+    }
+   ],
+   "pros": [
+    "Gewinn je Aktie +11 %; Franchise-Modell liefert rund 90 % der Restaurantmarge.",
+    "Wertangebote und digitale Aktionen zeigen Wirkung (US-Trend im September/Oktober positiv).",
+    "Dividendenrendite von 2,8 %."
+   ],
+   "risks": [
+    "Weniger Gäste in den USA; Preiserhöhungen glichen das aus.",
+    "Umsatz unter Erwartung; China mit negativen Vergleichsumsätzen.",
+    "Für das Q4 keine Besserung in den USA in Aussicht gestellt.",
+    "Aktie seit Jahresbeginn ca. −11 %."
+   ],
+   "src": [
+    [
+     "StockAnalysis: Kurs, Konsens, KGV",
+     "https://stockanalysis.com/stocks/mcd/"
+    ],
+    [
+     "Zacks: Q3-Zahlen",
+     "https://www.zacks.com/stock/news/3023287/mcdonald-s-q3-earnings-beat-on-franchised-margins-revenues-miss"
+    ],
+    [
+     "MarketBeat: Telefonkonferenz",
+     "https://www.marketbeat.com/instant-alerts/transcript-mcdonalds-q3-earnings-call-highlights-2026-11-07/"
+    ],
+    [
+     "Stocktwits/MENAFN: Kursziele nach Q3",
+     "https://menafn.com/1111922232/Mcdonalds-Q3-Report-Draws-Price-Target-Hikes-Across-Wall-Street-Freedom-Broker-Has-A-Different-Take"
+    ]
+   ]
+  },
+  {
+   "id": "nke",
+   "tk": "NKE",
+   "name": "Nike",
+   "ex": "NYSE",
+   "cur": "USD",
+   "sector": "Sportartikel",
+   "price": 35.85,
+   "pdate": "2026-11-17",
+   "psrc": "TIKR",
+   "est": false,
+   "t": {
+    "avg": 36,
+    "low": 19,
+    "high": 60,
+    "basis": "Konsens ca. 36 $ laut TIKR (18.11.); Spanne 19 $ bis 60 $ (Jefferies, höchstes Ziel)."
+   },
+   "cs": {
+    "label": "Halten (Hold)",
+    "tone": "neu",
+    "note": "26 von 42 Analysten halten, 10 raten zum Kauf (Koyfin)."
+   },
+   "growth": {
+    "big": "−4 %",
+    "sub": "Umsatz GJ27-Q1; Ausblick: hoher einstelliger Rückgang",
+    "tone": "neg"
+   },
+   "val": {
+    "big": "KGV ≈ 28",
+    "sub": "auf GJ27-Prognose, bei fallendem Gewinn",
+    "tone": "neu"
+   },
+   "q": {
+    "v": "n",
+    "head": "EPS besser, Ausblick schwach",
+    "period": "Q1 Geschäftsjahr 2027",
+    "date": "2026-10-01",
+    "rows": [
+     {
+      "k": "Umsatz",
+      "a": "11,21 Mrd. $ (−4 %)",
+      "e": "11,33 Mrd. $",
+      "r": "miss"
+     },
+     {
+      "k": "Ergebnis je Aktie (bereinigt)",
+      "a": "0,48 $",
+      "e": "0,44 $",
+      "r": "beat"
+     },
+     {
+      "k": "Bruttomarge",
+      "a": "42,8 % (+0,6 Punkte)",
+      "e": "",
+      "r": "good"
+     },
+     {
+      "k": "Ausblick GJ27: Ergebnis je Aktie",
+      "a": "1,15–1,35 $",
+      "e": "1,69 $",
+      "r": "miss"
+     },
+     {
+      "k": "Greater China",
+      "a": "−26 % (währungsbereinigt)",
+      "e": "",
+      "r": "bad"
+     }
+    ],
+    "bullets": [
+     "Für das Geschäftsjahr 2027 erwartet Nike einen Umsatzrückgang im hohen einstelligen Prozentbereich.",
+     "Nike startet „Pace“, ein neues Betriebsmodell; Goldman erwartet dadurch Druck auf Margen und Gewinn 2027 und 2028.",
+     "Beim Investorentag am 17.11. nannte Nike Ziele für 2031: 3,00–3,50 $ Gewinn je Aktie, 12–14 % operative Marge."
+    ]
+   },
+   "kpi": [
+    [
+     "Dividende",
+     "1,64 $ pro Jahr, mehr als der Gewinn je Aktie (Prognose 1,15–1,35 $)"
+    ],
+    [
+     "Kurs 12 Monate",
+     "−43 %"
+    ],
+    [
+     "Konsens-Ziel vor einem Jahr",
+     "83 $ (heute ca. 36 $)"
+    ]
+   ],
+   "an": [
+    {
+     "f": "Jefferies",
+     "r": "Buy",
+     "pt": 60
+    },
+    {
+     "f": "Barclays",
+     "r": "Overweight",
+     "pt": 42
+    },
+    {
+     "f": "Citi",
+     "r": "Neutral",
+     "pt": 32
+    },
+    {
+     "f": "Goldman Sachs",
+     "r": "Neutral",
+     "pt": 30
+    },
+    {
+     "f": "Wells Fargo",
+     "r": "–",
+     "pt": 30
+    },
+    {
+     "f": "Bank of America",
+     "r": "Underperform",
+     "pt": 24
+    }
+   ],
+   "pros": [
+    "Ergebnis je Aktie über Erwartung, Bruttomarge +0,6 Punkte.",
+    "Sparprogramm „Pace“ und Langfristziele 2031 (Jefferies: „glaubwürdiger Boden“).",
+    "Forward-KGV unter dem 5-Jahres-Schnitt von 31."
+   ],
+   "risks": [
+    "Umsatz −4 %, Ausblick für 2027 deutlich unter den Erwartungen.",
+    "China (−26 %), Jordan und Sportswear schwach.",
+    "Dividende liegt über dem erwarteten Gewinn je Aktie.",
+    "Kursziele fallen weiter; die Aktie verlor in 12 Monaten 43 %."
+   ],
+   "src": [
+    [
+     "TIKR: Jefferies-Ziel, Kurs und Konsens",
+     "https://www.tikr.com/blog/jefferies-60-target-says-nikes-selloff-went-too-far"
+    ],
+    [
+     "Benzinga: Q1-Zahlen und Analystenurteile",
+     "https://www.benzinga.com/node/62140704"
+    ],
+    [
+     "Stocktwits/MENAFN: Kursziel-Senkungen",
+     "https://menafn.com/1111751554/NKE-Stock-Cracks-Premarket-Analysts-Slash-Targets-On-Weak-Outlook-Citi-Calls-Nike-A-Cost-Cutting-Story"
+    ]
+   ]
+  },
+  {
+   "id": "ant",
+   "tk": "ANT",
+   "name": "Anthropic",
+   "ex": "NASDAQ",
+   "cur": "USD",
+   "sector": "KI-Entwickler (Claude)",
+   "price": 97.17,
+   "pdate": "2026-11-19",
+   "psrc": "Schlusskurs Handelstag 1",
+   "est": false,
+   "note": "Transparenz: Anthropic ist der Hersteller von Claude, dem Assistenten, der diese App gebaut hat. Die Aktie wird nach denselben Regeln eingestuft wie alle anderen.",
+   "t": {
+    "avg": 98.5,
+    "low": 92,
+    "high": 105,
+    "basis": "Nur zwei Stimmen: Morningstar (Fair Value 92 $) und KGI Securities (Kauf, 105 $). Der Mittelwert ist kein Konsens."
+   },
+   "cs": {
+    "label": "Dünne Basis",
+    "tone": "neu",
+    "note": "Vor dem Handelsstart nur zwei Analystenstimmen gefunden."
+   },
+   "growth": {
+    "big": "offen",
+    "sub": "noch keine Quartalszahlen als börsennotierte Firma",
+    "tone": "na"
+   },
+   "val": {
+    "big": "ca. 1,5 Bio. $",
+    "sub": "Bewertung zum Ausgabepreis von 83 $",
+    "tone": "na"
+   },
+   "q": {
+    "v": "na",
+    "head": "noch keine Zahlen",
+    "title": "IPO-Eckdaten",
+    "period": "Börsengang",
+    "date": "2026-11-19",
+    "rows": [
+     {
+      "k": "Ausgabepreis",
+      "a": "83 $",
+      "e": "Spanne 70–78 $",
+      "r": null
+     },
+     {
+      "k": "Eröffnungskurs",
+      "a": "111,50 $ (+34 %)",
+      "e": "",
+      "r": null
+     },
+     {
+      "k": "Tagesspanne am 19.11.",
+      "a": "92,72 $ – 114,99 $",
+      "e": "",
+      "r": null
+     },
+     {
+      "k": "Schlusskurs am 19.11.",
+      "a": "97,17 $ (+17 %)",
+      "e": "",
+      "r": null
+     },
+     {
+      "k": "Emission",
+      "a": "ca. 980 Mio. Aktien, 81,3 Mrd. $",
+      "e": "größter Börsengang bisher",
+      "r": null
+     }
+    ],
+    "bullets": [
+     "Quartalszahlen als börsennotiertes Unternehmen liegen noch nicht vor."
+    ]
+   },
+   "kpi": [
+    [
+     "Nvidia-Investment",
+     "20 Mrd. $ insgesamt (10 Mrd. $ Partnerschaft 11/2025 und 10 Mrd. $ Aktienkauf zum IPO)"
+    ],
+    [
+     "Privatplatzierung",
+     "26 Mrd. $; u. a. Nvidia und AMD kauften zum IPO-Preis"
+    ],
+    [
+     "Nachfrage",
+     "Orderbuch fast 7-fach überzeichnet"
+    ]
+   ],
+   "an": [
+    {
+     "f": "KGI Securities",
+     "r": "Buy",
+     "pt": 105
+    },
+    {
+     "f": "Morningstar (Fair Value)",
+     "r": "–",
+     "pt": 92
+    }
+   ],
+   "pros": [
+    "Größter Börsengang der Geschichte bei sehr hoher Nachfrage.",
+    "Erster Handelstag +17 % über dem Ausgabepreis.",
+    "KGI Securities rät zum Kauf (Ziel 105 $)."
+   ],
+   "risks": [
+    "Am Debüttag schwankte die Aktie zwischen 92,72 $ und 114,99 $.",
+    "Hohe Bewertung ohne öffentliche Quartalshistorie.",
+    "KI-Aktien gaben am Debüttag nach; die Stimmung für KI-Ausgaben bleibt ein Treiber.",
+    "Wenig Analystenabdeckung."
+   ],
+   "src": [
+    [
+     "FourWeekMBA: Schlusskurs Tag 1",
+     "https://fourweekmba.com/ai-anthropic-closes-day-one-at-97-17-up-17-from-83-ipo/"
+    ],
+    [
+     "StockAnalysis: Eröffnung und Emission",
+     "https://stockanalysis.com/news/anthropic-opens-34-percent-above-ipo-price/"
+    ],
+    [
+     "Fast Company: Preisspanne und Analysten",
+     "https://www.fastcompany.com/91644956/w_32"
+    ],
+    [
+     "Al Jazeera: Handelsstart",
+     "https://www.aljazeera.com/economy/2026/11/19/anthropic-starts-trading-in-the-us-after-blockbuster-ipo"
+    ]
+   ]
+  },
+  {
+   "id": "ftg",
+   "tk": "FTG",
+   "name": "Fit Group AG",
+   "ex": "Wiener Börse (Direct Market Plus)",
+   "cur": "EUR",
+   "sector": "Nahrungsergänzung und Recovery-Produkte (FGN, FITGUN)",
+   "price": 61.6,
+   "pdate": "2026-11-02",
+   "psrc": "Investing.com",
+   "est": false,
+   "note": "Annahme: Ich habe Fit Group AG (Wien, ISIN DE000A426PD9) verwendet. Falls du eine andere Firma meinst, sag Bescheid.",
+   "t": {
+    "avg": 16,
+    "low": 16,
+    "high": 16,
+    "basis": "Ein einziger Analyst: Verkaufen, Ziel 16 €."
+   },
+   "cs": {
+    "label": "Verkaufen",
+    "tone": "neg",
+    "note": "Nur ein Analyst; Ziel 16 € (ca. −74 %)."
+   },
+   "growth": {
+    "big": "+82,7 %",
+    "sub": "Umsatz 1.1.–25.9.2026 ggü. Vorjahr (winzige Basis)",
+    "tone": "pos"
+   },
+   "val": {
+    "big": "KUV ≈ 24",
+    "sub": "Marktkap. 85 Mio. € ÷ Umsatzziel 2026 (3,62 Mio. €)",
+    "tone": "neg"
+   },
+   "q": {
+    "v": "na",
+    "head": "nur Jahres- und Ausblickmeldung",
+    "title": "Letzte Unternehmensmeldung",
+    "period": "Geschäftsjahr 2025 und Ausblick",
+    "dateText": "Ende 09/2026",
+    "rows": [
+     {
+      "k": "Umsatz 2025",
+      "a": "1,41 Mio. € (−10 %)",
+      "e": "",
+      "r": null
+     },
+     {
+      "k": "Umsatzziel 2026",
+      "a": "3,62 Mio. € (+156 %)",
+      "e": "",
+      "r": null
+     },
+     {
+      "k": "Umsatz 1.1.–25.9.2026",
+      "a": "+82,7 % ggü. Vorjahr",
+      "e": "",
+      "r": null
+     },
+     {
+      "k": "Handelsmarge (Management)",
+      "a": "ca. 58 %",
+      "e": "",
+      "r": null
+     },
+     {
+      "k": "Sonderkosten 2025",
+      "a": "> 1 Mio. € (Börsengang)",
+      "e": "",
+      "r": null
+     }
+    ],
+    "bullets": [
+     "Quartalszahlen mit Erwartungswerten wurden nicht gefunden; die Firma ist erst seit 18.06.2026 an der Börse."
+    ]
+   },
+   "kpi": [
+    [
+     "Marktkapitalisierung",
+     "ca. 85 Mio. € (2.11.)"
+    ],
+    [
+     "52-Wochen-Spanne",
+     "10,80 € – 62,00 €"
+    ],
+    [
+     "Kurs-Umsatz-Verhältnis",
+     "ca. 60 (2025) bzw. ca. 24 (Ziel 2026), abgeleitet"
+    ],
+    [
+     "Aktien im Umlauf",
+     "ca. 1,57 Mio."
+    ],
+    [
+     "Handelsvolumen",
+     "im Juli ca. 2.500 Aktien pro Tag"
+    ]
+   ],
+   "an": [
+    {
+     "f": "Einziger Analyst",
+     "r": "Sell",
+     "pt": 16
+    }
+   ],
+   "pros": [
+    "Umsatzziel 2026: +156 % auf 3,62 Mio. €.",
+    "Operatives Geschäft soll ein positives Ergebnis liefern; kaum Schulden.",
+    "Hohe Handelsmarge von ca. 58 % (Angabe der Firma)."
+   ],
+   "risks": [
+    "Winziges Unternehmen: 2025 nur 1,41 Mio. € Umsatz, −10 %.",
+    "Bewertung ca. 24- bis 60-facher Umsatz; der einzige Analyst sieht 16 €.",
+    "Extrem schwankend: −12,5 % an einem Tag (Okt.), 52-Wochen-Spanne 10,80–62,00 €.",
+    "Kaum Handel: ca. 2.500 Aktien pro Tag, einzelne Aufträge bewegen den Kurs.",
+    "Gründer meldeten Aktienverkäufe (EQS-Meldungen „Sell“, Details nicht geprüft)."
+   ],
+   "src": [
+    [
+     "Investing.com: Kurs und Analyst",
+     "https://uk.investing.com/equities/fit-group"
+    ],
+    [
+     "EQS-Meldung: Geschäftsjahr 2025 und Ausblick",
+     "https://live.deutsche-boerse.com/nachrichten/EQS-News-FIT-GROUP-AG-IPO-VORBEREITUNG-PRAEGT-2025--STARKES-WACHSTUM-IM-JAHR-2026-bd8bf179-0d0e-4e89-9e49-94e95417bf90"
+    ],
+    [
+     "Der Aktionär: Börsenstart in Wien",
+     "https://www.deraktionaer.de/artikel/commerce-brands-unicorns/fit-group-undav-werbepartner-rutscht-nach-boersenstart-ab-20403150.html"
+    ]
+   ]
+  }
+ ]
+}
