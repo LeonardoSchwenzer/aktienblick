@@ -1,0 +1,11 @@
+TSLA: 251 Tage (2025-11-28 bis 2026-11-27), 182 Monate, letzter Schluss 400.0, Börsenpreis 400.0 USD, Name 'Tesla, Inc.', erster Handel 2010-06-29
+NVDA: 251 Tage (2025-11-28 bis 2026-11-27), 307 Monate, letzter Schluss 150.49, Börsenpreis 150.49 USD, Name 'NVIDIA Corporation', erster Handel 1999-01-22
+AMD: 251 Tage (2025-11-28 bis 2026-11-27), 169 Monate, letzter Schluss 424.54, Börsenpreis 424.54 USD, Name 'Advanced Micro Devices, Inc.', erster Handel 1980-03-17
+NVO: 251 Tage (2025-11-28 bis 2026-11-27), 184 Monate, letzter Schluss 41.13, Börsenpreis 41.13 USD, Name 'Novo Nordisk A/S', erster Handel 1981-04-30
+V: 251 Tage (2025-11-28 bis 2026-11-27), 207 Monate, letzter Schluss 430.0, Börsenpreis 430.0 USD, Name 'Visa Inc.', erster Handel 2008-03-19
+MA: 251 Tage (2025-11-28 bis 2026-11-27), 227 Monate, letzter Schluss 667.08, Börsenpreis 667.08 USD, Name 'Mastercard Incorporated', erster Handel 2006-05-25
+MCD: 251 Tage (2025-11-28 bis 2026-11-27), 169 Monate, letzter Schluss 282.66, Börsenpreis 282.66 USD, Name 'McDonald's Corporation', erster Handel 1966-07-05
+NKE: 251 Tage (2025-11-28 bis 2026-11-27), 169 Monate, letzter Schluss 37.33, Börsenpreis 37.335 USD, Name 'NIKE, Inc.', erster Handel 1980-12-02
+ANT: 6 Tage (2026-11-19 bis 2026-11-27), 1 Monate, letzter Schluss 91.88, Börsenpreis 91.88 USD, Name 'Anthropic, PBC Class A Common Stock', erster Handel 2026-11-19
+FTG.VI: 115 Tage (2026-06-19 bis 2026-11-27), 6 Monate, letzter Schluss 81.8, Börsenpreis 81.8 EUR, Name 'Fit Group Ag', erster Handel 2026-06-19
+fertig: 10 von 10 Aktien; ohne Daten: keine
